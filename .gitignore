@@ -1,0 +1,19 @@
+# === Visual Studio / C++ build artifacts ===
+# Артефакты сборки — пересоздаются автоматически при каждой сборке в VS
+x64/
+Win32/
+Debug/
+Release/
+.vs/
+
+# Объектные и временные файлы компилятора
+*.obj
+*.ilk
+*.idb
+*.pdb
+*.tlog
+*.recipe
+*.log
+*.cache
+*.suo
+*.user
